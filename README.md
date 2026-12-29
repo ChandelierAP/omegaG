@@ -144,6 +144,10 @@ A button value can be:
 
 ## Configuration
 
+<!-- GROWTH
+Describe new user-facing options here. Keep device-specific examples with their mapping or platform notes instead of adding a guide for every controller.
+-->
+
 Config file: `%APPDATA%\ds4cc\config.toml` (Windows) or `~/.config/ds4cc/config.toml` (Linux) — all settings optional.
 
 ```toml
@@ -550,3 +554,4 @@ app_command = ""   # e.g. "wispr-flow" — adds "Open voice app" to the tray
 
 MIT
 
+Project notes: [Context](CONTEXT.md) · [Contributing](AGENTS.md)
